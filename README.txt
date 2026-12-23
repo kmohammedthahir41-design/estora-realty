@@ -1,22 +1,29 @@
-ESTORA REALTY - 5 PAGE WEBSITE
+ESTORA REALTY - OWNER PRESENTATION DEMO
 
-Pages included:
-1. index.html - Home
-2. buy.html - Buy properties with sample listings and filters
-3. rent.html - Rental property examples
-4. list-property.html - Property listing enquiry form
-5. contact.html - Contact enquiry form
-
-How to preview:
+HOW TO OPEN
 1. Extract this ZIP file.
-2. Keep all files in the same folder.
-3. Double-click index.html to open the home page in a browser.
-4. Use the top navigation to visit the other pages.
+2. Open the folder.
+3. Double-click index.html. It opens in your browser.
+4. Use the top menu to explore Buy, Rent, Commercial, About, Contact and List Property.
+5. Open admin.html to demonstrate the sample property management dashboard.
 
-Important before launch:
-- ESTORA is a temporary brand name.
-- Property listings, prices and locations are illustrative demo content, not verified live properties.
-- Forms only show a demo confirmation. They do not send or save submissions. A backend or form service is required for real enquiries.
-- Replace placeholder email and contact details.
-- Add privacy policy, terms, verified listings and appropriate legal disclosures before publishing commercially.
-- Images and fonts are loaded from external sources and require internet access.
+DEMO FEATURES
+- Responsive multi-page real estate website.
+- Sample property cards and detail pages.
+- Buy page search filters.
+- Demo enquiry forms with clear demo-only message.
+- Demo admin page: add, edit and delete sample listings.
+- Admin listing changes are stored in localStorage in that browser only.
+
+IMPORTANT LIMITATIONS
+This is a front-end presentation prototype, not a production website.
+- All properties, prices, phone number and email are placeholders.
+- Forms do not send enquiries to an owner.
+- Admin has no login or security.
+- Listings are stored only in the current browser and device.
+- No server database, cloud image storage, CRM, payment gateway or analytics is connected.
+- Images and fonts load from external services, so internet access is needed for those assets.
+- Replace all sample content and obtain permission to use real property photos before publishing.
+
+BEFORE SELLING / LAUNCHING
+A production build needs a domain and hosting, secure admin login, database, real enquiry delivery (email/WhatsApp/CRM), image storage, backups, security updates, privacy notice, terms, and appropriate legal/RERA review depending on the business and state.
